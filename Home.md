@@ -9,6 +9,7 @@ The original neggia is extended here with:
 The project is rather experimental and its aim is to clear the origin of possible performance bottlenecks rather than providing a final high performance solution.
 
 TODO:
-1. add Boost into CMake
-2. provide control with env variables
-3. discuss idea of a unique file:dataset id
+1. improve memory handling in synchronized Dataset methods 
+2. add Boost into CMake
+3. provide control with env variables
+4. discuss idea of a unique file:dataset id
