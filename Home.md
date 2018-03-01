@@ -17,3 +17,6 @@ TODO:
 
 Build & install:
 1. ....
+
+References:
+1. PReSTO - MX sw stack, https://www.nsc.liu.se/support/presto/
