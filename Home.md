@@ -12,8 +12,8 @@ Synchronized neggia is _a prototyping project_ and it aims to uncover origins of
 
 ## Components
 1. dectris-neggia plugin
-2. monitor utility
-3. test utility
+2. [monitor utility](neggia_sync_util)
+3. [test utility](neggia_sync_test)
 
 ## Build & install
 1. mkdir -p build; cd build
