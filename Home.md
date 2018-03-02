@@ -16,7 +16,14 @@ Synchronized neggia is _a prototyping project_ and it aims to uncover origins of
 3. [test utility](neggia_sync_test)
 
 ## Build & install
-Note: we are in **synch** branch !
+
+Please note we are in **synch** branch !
+So remember to checkout **synch** branch after download:
+1. git clone ...
+2. cd neggia
+3. **git checkout synch**
+
+and then proceed with normal installation
 1. mkdir -p build; cd build
 2. cmake ..
 3. make
