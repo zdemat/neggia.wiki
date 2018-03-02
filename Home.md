@@ -2,7 +2,7 @@
 
 ## synchronized neggia - A prototyping project
 
-Decreased performance [1] of the [Dectris-neggia plugin](https://github.com/dectris/neggia) can be experienced with current (Nov 2017) GPFS filesystems.
+Decreased performance [1] of the [Dectris-neggia plugin](https://github.com/dectris/neggia) can be experienced with current (Nov&nbsp;2017) GPFS filesystems.
 
 The original neggia is extended here with:
 1. few simple tools to test some aspects of the library
