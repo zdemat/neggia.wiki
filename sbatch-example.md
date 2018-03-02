@@ -25,9 +25,6 @@ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$NEGGIA_ROOT/usr/local/lib
 export PATH=$PATH:$NEGGIA_ROOT/usr/local/bin
 export NEGGIA_PLUGIN=$NEGGIA_ROOT/usr/local/lib/dectris-neggia.so
 
-# overwrite LIB in XDS.INP
-sed -i '/LIB=/c\LIB='"$NEGGIA_PLUGIN" XDS.INP
-
 # define current and working directory
 # note: use shared directory out of gpfs
 WDIR=/nfs/perf1/test/xdstmpdir.$SLURM_JOB_ID
@@ -43,6 +40,9 @@ mpirun --map-by node -n $SLURM_JOB_NUM_NODES neggia_sync_util --remove > /dev/nu
 mkdir -p $WDIR
 cp XDS.INP $WDIR
 cd $WDIR
+
+# overwrite LIB in XDS.INP
+sed -i '/LIB=/c\LIB='"$NEGGIA_PLUGIN" XDS.INP
 
 # run XDS
 xds_par
