@@ -16,6 +16,7 @@ Synchronized neggia is _a prototyping project_ and it aims to uncover origins of
 3. [test utility](neggia_sync_test)
 
 ## Build & install
+Note: we are in **synch** branch !
 1. mkdir -p build; cd build
 2. cmake ..
 3. make
