@@ -10,6 +10,11 @@ The original neggia is extended here with:
 
 Synchronized neggia is _a prototyping project_ and it aims to uncover origins of possible performance bottlenecks rather than providing a final robust and high performance solution.
 
+## Components
+1. dectris-neggia plugin
+2. monitor utility
+3. test utility
+
 ## Build & install
 1. mkdir -p build; cd build
 2. cmake ..
@@ -17,4 +22,4 @@ Synchronized neggia is _a prototyping project_ and it aims to uncover origins of
 4. make install DESTDIR=/root_or_any_directory
 
 ## References
-1. PReSTO - MX sw stack:_ XDS, XDSAPP benchmark at Aurora vs. Triolith_, https://www.nsc.liu.se/support/presto/Triolith_vs_Aurora/
+1. PReSTO - MX sw stack: _XDS, XDSAPP benchmark at Aurora vs. Triolith_, https://www.nsc.liu.se/support/presto/Triolith_vs_Aurora/
