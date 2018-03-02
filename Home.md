@@ -1,6 +1,6 @@
-# synchronized-neggia
+# neggia_sync
 
-## Prototyping project
+## synchronized neggia - A prototyping project
 
 Decreased performance of the [Dectris-neggia plugin](https://github.com/dectris/neggia) can be experienced with current (Nov 2017) GPFS filesystems.
 
