@@ -3,3 +3,4 @@
 3. provide control with env variables
 4. discuss idea of a unique file:dataset id
 5. std::put_time in gcc<5
+6. Dataset copy constructor&destructor **!!!**
