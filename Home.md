@@ -17,7 +17,7 @@ Synchronized neggia is _a prototyping project_ and it aims to uncover origins of
 
 ## Settings
 
-Setting environment variable NEGGIA_SYNC_DISABLE will effectively disable the synchronization during data reads.
+Setting environment variable NEGGIA_SYNC_DISABLE will effectively disable the synchronization during data reads. This may be useful for testing.
 ```
 export NEGGIA_SYNC_DISABLE=1
 ```
