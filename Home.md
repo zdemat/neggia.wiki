@@ -15,6 +15,13 @@ Synchronized neggia is _a prototyping project_ and it aims to uncover origins of
 2. [monitor utility](neggia_sync_util)
 3. [test utility](neggia_sync_test)
 
+## Settings
+
+Setting environment variable NEGGIA_SYNC_DISABLE will effectively disable the synchronization during data reads.
+```
+export NEGGIA_SYNC_DISABLE=1
+```
+
 ## Build & install
 
 Please note we are in **synch** branch !
